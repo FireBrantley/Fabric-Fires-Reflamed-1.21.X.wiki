@@ -1,3 +1,6 @@
+Ores and materials · MD
+Copy
+
 # Ores & Materials
  
 Fire's Reflamed adds four new materials, each with its own ore, processed form, and uses.
@@ -63,4 +66,3 @@ Aquamarine is primarily used for its armor set.
 | Block of Aquamarine | 9 Aquamarine Shards in a crafting grid |
  
 **Uses:** Aquamarine armor set (helmet, chestplate, leggings, boots)
- 
