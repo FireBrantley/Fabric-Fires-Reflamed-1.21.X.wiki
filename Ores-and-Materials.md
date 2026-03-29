@@ -1,6 +1,3 @@
-Ores and materials · MD
-Copy
-
 # Ores & Materials
  
 Fire's Reflamed adds four new materials, each with its own ore, processed form, and uses.
