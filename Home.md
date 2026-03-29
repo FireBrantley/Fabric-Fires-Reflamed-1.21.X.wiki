@@ -10,7 +10,6 @@ Created by **Fire_Brantley**, with contributions from **piecrusher65**.
  
 | Page | Description |
 |------|-------------|
-| [Installation](Installation) | How to install the mod |
 | [Ores & Materials](Ores-and-Materials) | Ruby, Steel, Titanium, Aquamarine |
 | [Tools & Weapons](Tools-and-Weapons) | Tools, swords, bats, and the Drill |
 | [Armor](Armor) | Aquamarine, Steel, and Titanium armor sets |
